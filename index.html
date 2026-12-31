@@ -89,8 +89,10 @@
       transition: color 0.25s;
     }
 
-    nav a:hover {
+    nav a:hover,
+    nav a.active { 
       color: var(--gold);
+      font-weight: 700;
     }
 
     /* Hero */
@@ -568,12 +570,11 @@
     <div class="nav-container">
       <div class="brand">豐基建設｜西區門戶計畫</div>
       <nav>
-        <a href="#gateway">西區門戶</a>
-        <a href="#axis">帝王軸線</a>
-        <a href="#market-rank">市場排名</a>
-        <a href="#structure">耐震精工</a>
-        <a href="#team">建築團隊</a>
-        <a href="#gallery">空間示意</a>
+        <a href="./index.html" class="active">首頁總覽</a>
+        <a href="./location.html">地段</a>
+        <a href="./team.html">團隊</a>
+        <a href="./facility.html">公設</a>
+        <a href="./floorplan.html">房型</a>
         <a href="#inquiry">預約諮詢</a>
         <a href="#contact">建案資訊</a>
       </nav>
