@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>房型與室內空間｜豐基皇居－22–51坪純粹格局</title>
+  <meta name="description" content="中正區預售屋豐基皇居規劃22–51坪純粹格局，滿足自住與資產配置需求，展示室內空間3D示意。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <div class="brand">豐基建設｜西區門戶計畫</div>
+      <nav>
+        <a href="./index.html">首頁總覽</a>
+        <a href="./location.html">地段</a>
+        <a href="./team.html">團隊</a>
+        <a href="./facility.html">公設</a>
+        <a href="./floorplan.html" class="active">房型</a>
+        <a href="#inquiry">預約諮詢</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="tag">22–51 坪純粹格局</div>
+    <h1>房型規劃與室內空間示意</h1>
+    <p>兼顧採光、動線與居住尺度，滿足都會菁英與家庭換屋的理想配置。</p>
+  </section>
+
+  <section id="gallery">
+    <div class="section-header">
+      <div class="subtitle">空間模擬</div>
+      <h2>豐基皇居｜室內空間 3D 示意</h2>
+      <p>以下圖片僅供 3D 合成示意圖參考，實際格局與建材依合約為準。</p>
+    </div>
+    <div class="gallery-grid">
+      <figure class="gallery-item">
+        <img src="./image/豐基皇居-室內空間-1-scaled.webp" alt="中正區預售屋豐基皇居室內空間示意 1" loading="lazy" />
+        <figcaption>室內空間示意 1</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="./image/豐基皇居-室內空間-2-scaled.webp" alt="中正區預售屋豐基皇居室內空間示意 2" loading="lazy" />
+        <figcaption>室內空間示意 2</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="./image/豐基皇居-室內空間-3-scaled.webp" alt="中正區預售屋豐基皇居室內空間示意 3" loading="lazy" />
+        <figcaption>室內空間示意 3</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="inquiry">
+    <div class="section-header"><div class="subtitle">專人服務</div><h2>索取各坪數格局圖與報價</h2></div>
+    <div class="form-section">
+      <form id="contactForm">
+        <div class="form-row">
+          <div class="form-group"><label for="name">1. 姓名 *</label><input type="text" id="name" required /></div>
+          <div class="form-group"><label for="phone">2. 電話 *</label><input type="tel" id="phone" required /></div>
+        </div>
+        <div class="form-group">
+          <label for="contact-time">3. 方便聯絡時間</label>
+          <select id="contact-time">
+            <option value="皆可">皆可</option>
+            <option value="平日上午 (09:00-12:00)">平日上午 (09:00–12:00)</option>
+            <option value="平日下午 (13:30-18:00)">平日下午 (13:30–18:00)</option>
+            <option value="平日晚間 (18:00-21:00)">平日晚間 (18:00–21:00)</option>
+            <option value="假日白天 (10:00-18:00)">假日白天 (10:00–18:00)</option>
+          </select>
+        </div>
+        <div class="form-group"><label for="message">4. 詢問內容</label><textarea id="message" placeholder="例如：想了解 22–51 坪格局圖與付款方式"></textarea></div>
+        <button type="submit" class="submit-btn" id="submitBtn">送出預約資料</button>
+        <p id="formStatus" style="margin-top: 14px; text-align: center; color: var(--gold);"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer><p>豐基建設｜豐基皇居 中正區預售屋（版權 © 2026 豐基建設所有）</p></footer>
+  <div class="mobile-cta-bar">
+    <a href="tel:0223710888" class="mobile-cta-btn call">立即致電</a>
+    <a href="#inquiry" class="mobile-cta-btn book">預約賞屋</a>
+  </div>
+  <script src="./form.js"></script>
+</body>
+</html>
