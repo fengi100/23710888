@@ -59,10 +59,20 @@ section { max-width: 1200px; margin: 0 auto; padding: 56px 24px; }
 .info-card h3 { color: var(--gold); font-size: 1.15rem; }
 .info-card p { color: var(--text-muted); font-size: 0.94rem; }
 
+/* 耐震精工卡片底圖樣式（底圖顯示度約 90%） */
+.info-card.bg-card { position: relative; overflow: hidden; min-height: 300px; background-size: cover; background-position: center; background-color: #120d0b; }
+.info-card.bg-card::before { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(18, 13, 11, 0.25) 0%, rgba(18, 13, 11, 0.08) 100%); z-index: 1; }
+.info-card.bg-card > * { position: relative; z-index: 2; text-shadow: 0 2px 6px rgba(0, 0, 0, 0.85); }
+
 .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
 .gallery-item { border-radius: 10px; overflow: hidden; border: 1px solid var(--border); background: var(--bg-card); }
 .gallery-item img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; }
 .gallery-item figcaption { padding: 12px 14px; font-size: 0.92rem; color: var(--text-muted); text-align: center; }
+
+/* 四大名師 24 張代表作網格 */
+.works-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; margin-top: 28px; }
+.works-grid .gallery-item img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; display: block; }
+.works-grid .gallery-item figcaption { padding: 8px 10px; font-size: 0.84rem; text-align: center; }
 
 .tables-dual { display: grid; grid-template-columns: 1.35fr 1fr; gap: 24px; margin-top: 24px; }
 .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; background: var(--bg-card); }
