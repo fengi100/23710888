@@ -1,5 +1,5 @@
 /* =========================================
-   1. 基礎變數與重設
+1. 基礎變數與重設
    ========================================= */
 :root {
   --bg-dark: #0d0d0d;
@@ -55,7 +55,7 @@ a {
 }
 
 /* =========================================
-   2. 頂部導覽列 (Header & Nav)
+2. 頂部導覽列 (Header & Nav)
    ========================================= */
 header {
   position: sticky;
@@ -116,7 +116,7 @@ nav a.active::after {
 }
 
 /* =========================================
-   3. 主視覺區 (Hero)
+3. 主視覺區 (Hero)
    ========================================= */
 .hero {
   text-align: center;
@@ -154,7 +154,7 @@ nav a.active::after {
 }
 
 /* =========================================
-   4. 通用區塊與標題 (Section & Header)
+4. 通用區塊與標題 (Section & Header)
    ========================================= */
 section {
   max-width: 1200px;
@@ -191,7 +191,216 @@ section {
 }
 
 /* =========================================
-   5. 圖片畫廊 / 公設示意 (Gallery Grid)
+5. 地段價值：四大數據卡片 (Stats Grid)
+   ========================================= */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 48px;
+}
+
+.stat-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 28px 16px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--gold);
+}
+
+.stat-card .num {
+  font-family: var(--font-serif);
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: var(--gold-light);
+  line-height: 1.2;
+}
+
+.stat-card .label {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+/* =========================================
+6. 西區門戶計畫圖文卡片 (Gateway Grid)
+   ========================================= */
+.gateway-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.gateway-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 28px;
+}
+
+.gateway-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+
+.gateway-card p {
+  color: var(--text-muted);
+  font-size: 0.96rem;
+  margin-bottom: 20px;
+}
+
+.img-box {
+  background-color: var(--bg-card-alt);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.img-box img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.img-caption {
+  padding: 10px 14px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.35);
+}
+
+/* =========================================
+7. 空拍實景橫向滑動地圖 (Map Scroll)
+   ========================================= */
+.map-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-card);
+}
+
+.map-scroll img {
+  width: 100%;
+  min-width: 760px;
+  height: auto;
+}
+
+.map-hint {
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 12px;
+}
+
+/* =========================================
+8. 內政部實價登錄 雙欄表格 (Luxury Table)
+   ========================================= */
+.tables-dual {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.table-wrap {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 24px;
+  overflow-x: auto;
+}
+
+.table-title {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--gold-light);
+  margin-bottom: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.table-title span {
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+.luxury-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  white-space: nowrap;
+}
+
+.luxury-table thead th {
+  background-color: rgba(201, 168, 106, 0.14);
+  color: var(--gold-light);
+  font-weight: 600;
+  padding: 12px 10px;
+  border-bottom: 1px solid var(--border-color);
+  text-align: center;
+}
+
+.luxury-table tbody td {
+  padding: 11px 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  color: var(--text-main);
+}
+
+.luxury-table tbody tr:hover {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+.luxury-table .center-col {
+  text-align: center;
+}
+
+.luxury-table .num-col {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.luxury-table tbody tr.highlight-row {
+  background-color: rgba(201, 168, 106, 0.18);
+  font-weight: 700;
+}
+
+.luxury-table tbody tr.highlight-row td {
+  color: var(--gold-light);
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.table-note {
+  margin-top: 14px;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* =========================================
+9. 圖片畫廊 / 公設示意 (Gallery Grid)
    ========================================= */
 .gallery-grid {
   display: grid;
@@ -227,7 +436,7 @@ section {
 }
 
 /* =========================================
-   6. 預約諮詢表單 (Inquiry Form)
+10. 預約諮詢表單 (Inquiry Form)
    ========================================= */
 .form-section {
   max-width: 720px;
@@ -311,7 +520,7 @@ section {
 }
 
 /* =========================================
-   7. 頁尾 (Footer)
+11. 頁尾 (Footer)
    ========================================= */
 footer {
   text-align: center;
@@ -323,15 +532,22 @@ footer {
 }
 
 /* =========================================
-   8. 手機底部懸浮 CTA 列 (Mobile CTA Bar)
+12. 手機底部懸浮 CTA 列 (Mobile CTA Bar)
    ========================================= */
 .mobile-cta-bar {
   display: none;
 }
 
 /* =========================================
-   9. 手機版與平板響應式設計 (RWD)
+13. 手機版與平板響應式設計 (RWD)
    ========================================= */
+@media (max-width: 960px) {
+  .gateway-grid,
+  .tables-dual {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 768px) {
   body {
     padding-bottom: 64px; /* 預留底部 CTA 按鈕高度 */
@@ -374,6 +590,25 @@ footer {
 
   section {
     padding: 48px 16px;
+  }
+
+  /* 手機版四大數據卡片：2x2 田字整齊排列 */
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-bottom: 32px;
+  }
+
+  .stat-card {
+    padding: 20px 12px;
+  }
+
+  .stat-card .num {
+    font-size: 1.45rem;
+  }
+
+  .stat-card .label {
+    font-size: 0.82rem;
   }
 
   /* 表單單欄排版 */
