@@ -5,10 +5,66 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>建築團隊與耐震精工｜豐基皇居－28層雙制震鋼骨地標</title>
   <meta name="description" content="豐基皇居攜手聯邦工程、日鐵工程、日本住友理工與千瑞營造，打造超越SRC耐震結構。蕭力仁、袁宗南、楊豪琳、孫培強四大名師聯手。" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://wego988.github.io/fengi-west/team.html" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@400;600;700&display=swap" rel="stylesheet" />
+  <!-- LINE / FB / Threads 分享預覽 (Open Graph) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="建築團隊與耐震精工｜豐基皇居－28層雙制震鋼骨地標" />
+  <meta property="og:description" content="豐基皇居攜手聯邦工程、日鐵工程、日本住友理工與千瑞營造，打造超越SRC耐震結構。蕭力仁、袁宗南、楊豪琳、孫培強四大名師聯手。" />
+  <meta property="og:url" content="https://wego988.github.io/fengi-west/team.html" />
+  <meta property="og:image" content="https://fengi.com.tw/wp-content/uploads/2025/08/精工.webp" />
+  <meta property="og:site_name" content="豐基皇居" />
+  <meta property="og:locale" content="zh_TW" />
   <link rel="stylesheet" href="./style.css" />
+  <style>
+    /* 耐震精工卡片底圖樣式（底圖顯示度約 90%） */
+    .info-card.bg-card {
+      position: relative;
+      overflow: hidden;
+      min-height: 300px;
+      background-size: cover;
+      background-position: center;
+      background-color: #120d0b;
+    }
+
+    .info-card.bg-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(18, 13, 11, 0.25) 0%, rgba(18, 13, 11, 0.08) 100%);
+      z-index: 1;
+    }
+
+    .info-card.bg-card > * {
+      position: relative;
+      z-index: 2;
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.85);
+    }
+
+    /* 24張團隊代表作網格 */
+    .works-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .works-grid .gallery-item img {
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      width: 100%;
+      display: block;
+    }
+
+    .works-grid .gallery-item figcaption {
+      padding: 8px 10px;
+      font-size: 0.84rem;
+      text-align: center;
+    }
+  </style>
 </head>
 <body>
   <header>
@@ -31,35 +87,37 @@
     <p>匯聚台灣與日本頂尖結構顧問與豪宅設計團隊，雕琢傳世 28 層鋼骨地標。</p>
   </section>
 
+  <!-- 耐震精工（背景直圖與 Logo 皆直接引用官網網址） -->
   <section id="structure">
     <div class="section-header">
       <div class="subtitle">結構與營造</div>
       <h2>超越 SRC 耐震結構，打造世界級精工建築</h2>
     </div>
     <div class="card-grid">
-      <div class="info-card">
-        <img class="logo-img" src="./image/國家精工.webp" alt="中正區預售屋豐基皇居VS聯邦工程" loading="lazy" />
+      <div class="info-card bg-card" style="background-image: url('https://fengi.com.tw/wp-content/uploads/2025/08/精工.webp');">
+        <img class="logo-img" src="https://fengi.com.tw/wp-content/uploads/2025/08/國家精工.webp" alt="中正區預售屋豐基皇居VS聯邦工程" loading="lazy" />
         <h3>聯邦工程顧問</h3>
         <p>國家級精工，高樓層豪宅御用結構顧問。</p>
       </div>
-      <div class="info-card">
-        <img class="logo-img" src="./image/制震.webp" alt="中正區預售屋豐基皇居VS日鐵工程" loading="lazy" />
+      <div class="info-card bg-card" style="background-image: url('https://fengi.com.tw/wp-content/uploads/2025/08/日鐵.webp');">
+        <img class="logo-img" src="https://fengi.com.tw/wp-content/uploads/2025/08/制震.webp" alt="中正區預售屋豐基皇居VS日鐵工程" loading="lazy" />
         <h3>日鐵工程 (原新日鐵)</h3>
         <p>世界制震首席技術導入。</p>
       </div>
-      <div class="info-card">
-        <img class="logo-img" src="./image/住友.webp" alt="中正區預售屋豐基皇居VS日本住友理工" loading="lazy" />
+      <div class="info-card bg-card" style="background-image: url('https://fengi.com.tw/wp-content/uploads/2025/08/高鐵1.webp');">
+        <img class="logo-img" src="https://fengi.com.tw/wp-content/uploads/2025/08/住友.webp" alt="中正區預售屋豐基皇居VS日本住友理工" loading="lazy" />
         <h3>日本住友理工</h3>
         <p>SUMITOMO RIKO 制震系統。</p>
       </div>
-      <div class="info-card">
-        <img class="logo-img" src="./image/千瑞.webp" alt="中正區預售屋豐基皇居VS千瑞營造" loading="lazy" />
+      <div class="info-card bg-card" style="background-image: url('https://fengi.com.tw/wp-content/uploads/2025/08/營造.webp');">
+        <img class="logo-img" src="https://fengi.com.tw/wp-content/uploads/2025/08/千瑞.webp" alt="中正區預售屋豐基皇居VS千瑞營造" loading="lazy" />
         <h3>千瑞營造</h3>
         <p>千瑞營造股份有限公司專業施工。</p>
       </div>
     </div>
   </section>
 
+  <!-- 豪宅御用團隊（已補齊24張代表作圖片） -->
   <section id="team">
     <div class="section-header">
       <div class="subtitle">四大名師聯手</div>
@@ -83,19 +141,59 @@
         <p>代表作：陶朱隱園、忠泰明日綻、宏盛陽明、忠泰品中山、精銳博、德運京鼎</p>
       </div>
     </div>
+
+    <!-- 24張團隊代表作 -->
+    <div class="works-grid">
+      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/孫培強-陶朱隱園-768x512.jpg" alt="孫培強-陶朱隱園" loading="lazy" /><figcaption>孫培強-陶朱隱園</figcaption></figure>
+      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/孫培強-忠泰-明日綻-768x511.jpg" alt="孫培強-忠泰 明日綻" loading="lazy" /><figcaption>孫培強-忠泰 明日綻</figcaption></figure>
+      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/孫培強-宏盛陽明-768x1152.jpg" alt="孫培強-宏盛陽明" loading="lazy" /><figcaption>孫培強-宏盛陽明</figcaption></figure>
+      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/孫培強-忠泰品中山-768x512.jpg" alt="孫培強-忠泰品中山" loading="lazy" /><figcaption>孫培強-忠泰品中山</figcaption></figure>
+      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/孫培強-精銳博-768x512.jpg" alt="孫培強-精銳博" loading="lazy" /><figcaption>孫培強-精銳博</figcaption></figure>
+      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/孫培強-德運京鼎-768x514.jpg" alt="孫培強-德運京鼎" loading="lazy" /><figcaption>孫培強-德運京鼎</figcaption></figure>
+
+      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/袁宗南-台北雙星-768x403.jpg" alt="袁宗南-台北雙星" loading="lazy" /><figcaption>袁宗南-台北雙星</figcaption></figure>
+      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/袁宗南-回建築-768x1152.jpg" alt="袁宗南-回建築" loading="lazy" /><figcaption>袁宗南-回建築</figcaption></figure>
+      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/袁宗南-宏盛國際金融中心-768x1152.jpg" alt="袁宗南-宏盛國際金融中心" loading="lazy" /><figcaption>袁宗南-宏盛國際金融中心</figcaption></figure>
+      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/袁宗南-新光南港老爺行旅-768x512.jpg" alt="袁宗南-新光南港老爺行旅" loading="lazy" /><figcaption>袁宗南-新光南港老爺行旅</figcaption></figure>
+      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/袁宗南-高雄海洋流行音樂中心-768x432.jpg" alt="袁宗南-高雄海洋流行音樂中心" loading="lazy" /><figcaption>袁宗南-高雄海洋流行音樂中心</figcaption></figure>
+      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/袁宗南-吉美一品花園-768x513.jpg" alt="袁宗南-吉美一品花園" loading="lazy" /><figcaption>袁宗南-吉美一品花園</figcaption></figure>
+
+      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/楊豪林-合環新店-768x432.jpg" alt="楊豪琳-合環新店" loading="lazy" /><figcaption>楊豪琳-合環新店</figcaption></figure>
+      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/楊豪林-昕世代-768x480.jpg" alt="楊豪琳-昕世代" loading="lazy" /><figcaption>楊豪琳-昕世代</figcaption></figure>
+      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/楊豪林-台中國泰層峰-768x512.jpg" alt="楊豪琳-台中國泰層峰" loading="lazy" /><figcaption>楊豪琳-台中國泰層峰</figcaption></figure>
+      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/楊豪林-合環御寶-768x506.jpg" alt="楊豪琳-合環御寶" loading="lazy" /><figcaption>楊豪琳-合環御寶</figcaption></figure>
+      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/楊豪林-開璽吾界-768x432.jpg" alt="楊豪琳-開璽吾界" loading="lazy" /><figcaption>楊豪琳-開璽吾界</figcaption></figure>
+
+      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/蕭力仁-大華湖閱-768x692.jpg" alt="蕭力仁-大華湖閱" loading="lazy" /><figcaption>蕭力仁-大華湖閱</figcaption></figure>
+      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/蕭力仁-一豐州-768x520.jpg" alt="蕭力仁-一豐州" loading="lazy" /><figcaption>蕭力仁-一豐州</figcaption></figure>
+      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/蕭力仁-昶賀昆陽園-768x1152.jpg" alt="蕭力仁-昶賀昆陽園" loading="lazy" /><figcaption>蕭力仁-昶賀昆陽園</figcaption></figure>
+      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/蕭力仁-PARK259-768x1152.jpg" alt="蕭力仁-PARK259" loading="lazy" /><figcaption>蕭力仁-PARK259</figcaption></figure>
+      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/蕭力仁-禾碩榮星-768x682.jpg" alt="蕭力仁-禾碩榮星" loading="lazy" /><figcaption>蕭力仁-禾碩榮星</figcaption></figure>
+      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/蕭力仁-瑞光社會住宅-768x512.jpg" alt="蕭力仁-瑞光社會住宅" loading="lazy" /><figcaption>蕭力仁-瑞光社會住宅</figcaption></figure>
+      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/蕭力仁-達永沐夏-768x512.jpg" alt="蕭力仁-達永沐夏" loading="lazy" /><figcaption>蕭力仁-達永沐夏</figcaption></figure>
+    </div>
   </section>
 
   <section id="inquiry">
-    <div class="section-header"><div class="subtitle">專人服務</div><h2>預約賞屋與諮詢</h2></div>
+    <div class="section-header">
+      <div class="subtitle">專人服務</div>
+      <h2>預約賞屋與諮詢</h2>
+    </div>
     <div class="form-section">
       <form id="contactForm">
         <div class="form-row">
-          <div class="form-group"><label for="name">1. 姓名 *</label><input type="text" id="name" required /></div>
-          <div class="form-group"><label for="phone">2. 電話 *</label><input type="tel" id="phone" required /></div>
+          <div class="form-group">
+            <label for="name">1. 姓名 *</label>
+            <input type="text" id="name" name="姓名" placeholder="請輸入您的姓名" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">2. 電話 *</label>
+            <input type="tel" id="phone" name="電話" placeholder="例如：0912-345-678" required />
+          </div>
         </div>
         <div class="form-group">
           <label for="contact-time">3. 方便聯絡時間</label>
-          <select id="contact-time">
+          <select id="contact-time" name="方便聯絡時間">
             <option value="皆可">皆可</option>
             <option value="平日上午 (09:00-12:00)">平日上午 (09:00–12:00)</option>
             <option value="平日下午 (13:30-18:00)">平日下午 (13:30–18:00)</option>
@@ -103,14 +201,19 @@
             <option value="假日白天 (10:00-18:00)">假日白天 (10:00–18:00)</option>
           </select>
         </div>
-        <div class="form-group"><label for="message">4. 詢問內容</label><textarea id="message" placeholder="想了解結構工法或預約專人介紹"></textarea></div>
+        <div class="form-group">
+          <label for="message">4. 詢問內容</label>
+          <textarea id="message" name="詢問內容" placeholder="想了解結構工法或預約專人介紹"></textarea>
+        </div>
         <button type="submit" class="submit-btn" id="submitBtn">送出預約資料</button>
         <p id="formStatus" style="margin-top: 14px; text-align: center; color: var(--gold);"></p>
       </form>
     </div>
   </section>
 
-  <footer><p>豐基建設｜豐基皇居 中正區預售屋（版權 © 2026 豐基建設所有）</p></footer>
+  <footer>
+    <p>豐基建設｜豐基皇居 中正區預售屋（版權 © 2027 豐基建設所有）</p>
+  </footer>
   <div class="mobile-cta-bar">
     <a href="tel:0223710888" class="mobile-cta-btn call">立即致電</a>
     <a href="#inquiry" class="mobile-cta-btn book">預約賞屋</a>
