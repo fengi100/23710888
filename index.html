@@ -61,6 +61,15 @@
       text-decoration: none;
     }
 
+    /* 控制手機與電腦版換行及分隔符號 */
+    .m-br {
+      display: none;
+    }
+
+    .pc-sep {
+      display: inline;
+    }
+
     /* Navigation */
     header {
       position: sticky;
@@ -128,7 +137,9 @@
     }
 
     .hero h1 {
-      font-size: clamp(2rem, 4.5vw, 3.2rem);
+      font-size: clamp(1.55rem, 6vw, 2.8rem);
+      line-height: 1.35;
+      text-wrap: balance;
       color: #fff;
       margin-bottom: 14px;
     }
@@ -137,7 +148,9 @@
       max-width: 720px;
       margin: 0 auto 28px;
       color: var(--text-muted);
-      font-size: 1.05rem;
+      font-size: clamp(0.92rem, 3.8vw, 1.05rem);
+      line-height: 1.7;
+      text-wrap: balance;
     }
 
     .hero-logo {
@@ -167,7 +180,9 @@
     }
 
     .section-header h2 {
-      font-size: clamp(1.5rem, 3vw, 2.2rem);
+      font-size: clamp(1.3rem, 5.2vw, 2.1rem);
+      line-height: 1.4;
+      text-wrap: balance;
       color: #fff;
       margin-bottom: 12px;
     }
@@ -296,7 +311,7 @@
       gap: 14px;
     }
 
-    /* Engineering cards with background photo */
+    /* 耐震精工卡片底圖樣式（底圖顯示度約 90%） */
     .info-card.bg-card {
       position: relative;
       overflow: hidden;
@@ -317,6 +332,7 @@
     .info-card.bg-card > * {
       position: relative;
       z-index: 2;
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.85);
     }
 
     .info-card img.logo-img {
@@ -344,8 +360,8 @@
 
     .works-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
-      gap: 12px;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
       margin-top: 28px;
     }
 
@@ -375,8 +391,8 @@
     }
 
     .works-grid .gallery-item figcaption {
-      padding: 8px 10px;
-      font-size: 0.84rem;
+      padding: 10px 12px;
+      font-size: 0.88rem;
     }
 
     /* Footer / Contact */
@@ -417,13 +433,6 @@
       border-top: 1px solid var(--border);
       color: var(--text-muted);
       font-size: 0.88rem;
-    }
-
-    @media (max-width: 860px) {
-      .gateway-grid,
-      .contact-grid {
-        grid-template-columns: 1fr;
-      }
     }
 
     /* Dual Rank Tables */
@@ -511,12 +520,6 @@
       border-bottom-color: rgba(221, 189, 135, 0.35);
     }
 
-    @media (max-width: 900px) {
-      .tables-dual {
-        grid-template-columns: 1fr;
-      }
-    }
-
     /* Inquiry Form */
     .form-section {
       max-width: 720px;
@@ -590,7 +593,26 @@
       background: var(--gold-soft);
     }
 
+    @media (max-width: 900px) {
+      .tables-dual {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 860px) {
+      .gateway-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
     @media (max-width: 640px) {
+      .m-br {
+        display: block;
+      }
+      .pc-sep {
+        display: none;
+      }
       .form-row {
         grid-template-columns: 1fr;
       }
@@ -621,8 +643,11 @@
   <section class="hero">
     <img class="hero-logo" src="./image/皇居-512.webp" alt="豐基皇居 LOGO" />
     <div class="tag">博愛特區．絕版珍藏</div>
-    <h1>西區門戶計畫｜豐基皇居</h1>
-    <p>台北雙星總統府｜站上城中至高，佈局國家核心。<br />22–51 坪純粹格局，28 層雙制震鋼骨地標。</p>
+    <h1>西區門戶計畫<span class="pc-sep">｜</span><br class="m-br" />豐基皇居</h1>
+    <p>
+      台北雙星總統府<span class="pc-sep">｜</span><br class="m-br" />站上城中至高，佈局國家核心。<br />
+      22–51 坪純粹格局，<br class="m-br" />28 層雙制震鋼骨地標。
+    </p>
   </section>
 
   <!-- 西區門戶計畫核心 -->
@@ -668,11 +693,11 @@
     </div>
   </section>
 
-  <!-- 山水軸線（已移除5個地標方塊） -->
+  <!-- 山水軸線 -->
   <section id="axis">
     <div class="section-header">
       <div class="subtitle">城心文化底蘊</div>
-      <h2>山水大聚大匯，台北帝王軸線</h2>
+      <h2>山水大聚大匯<span class="pc-sep">，</span><br class="m-br" />台北帝王軸線</h2>
       <p>台北城心群山羅列，淡水河、新店溪二水環抱；相映未來雙星，開啟西區門戶。群山、總統府、豐基皇居、未來雙星－帝王軸線，就此縱橫台北城。</p>
     </div>
 
@@ -686,7 +711,7 @@
   <section id="market-rank">
     <div class="section-header">
       <div class="subtitle">市場實價數據</div>
-      <h2>北市預售案｜10月成交排名</h2>
+      <h2>北市預售案<span class="pc-sep">｜</span><br class="m-br" />10月成交排名</h2>
       <p>中正區平均單價穩居全市第 2 名（163.34 萬/坪），顯示博愛特區與西區門戶核心強勁的保值與領漲動能。</p>
     </div>
 
@@ -871,11 +896,11 @@
     </div>
   </section>
 
-  <!-- 耐震精工（背景直圖與 Logo 皆直接引用官網網址） -->
+  <!-- 耐震精工 -->
   <section id="structure">
     <div class="section-header">
       <div class="subtitle">結構與營造</div>
-      <h2>超越 SRC 耐震結構，打造世界級精工建築</h2>
+      <h2>超越 SRC 耐震結構<span class="pc-sep">，</span><br class="m-br" />打造世界級精工建築</h2>
     </div>
     <div class="card-grid">
       <div class="info-card bg-card" style="background-image: url('https://fengi.com.tw/wp-content/uploads/2025/08/精工.webp');">
@@ -901,7 +926,7 @@
     </div>
   </section>
 
-  <!-- 豪宅御用團隊（已補齊24張代表作圖片） -->
+  <!-- 豪宅御用團隊（首頁精選8張代表作） -->
   <section id="team">
     <div class="section-header">
       <div class="subtitle">四大名師聯手</div>
@@ -926,39 +951,23 @@
       </div>
     </div>
 
-    <!-- 24張團隊代表作 -->
+    <!-- 精選 8 張團隊代表作 -->
     <div class="works-grid">
       <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/孫培強-陶朱隱園-768x512.jpg" alt="孫培強-陶朱隱園" loading="lazy" /><figcaption>孫培強-陶朱隱園</figcaption></figure>
       <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/孫培強-忠泰-明日綻-768x511.jpg" alt="孫培強-忠泰 明日綻" loading="lazy" /><figcaption>孫培強-忠泰 明日綻</figcaption></figure>
-      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/孫培強-宏盛陽明-768x1152.jpg" alt="孫培強-宏盛陽明" loading="lazy" /><figcaption>孫培強-宏盛陽明</figcaption></figure>
-      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/孫培強-忠泰品中山-768x512.jpg" alt="孫培強-忠泰品中山" loading="lazy" /><figcaption>孫培強-忠泰品中山</figcaption></figure>
-      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/孫培強-精銳博-768x512.jpg" alt="孫培強-精銳博" loading="lazy" /><figcaption>孫培強-精銳博</figcaption></figure>
-      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/孫培強-德運京鼎-768x514.jpg" alt="孫培強-德運京鼎" loading="lazy" /><figcaption>孫培強-德運京鼎</figcaption></figure>
 
       <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/袁宗南-台北雙星-768x403.jpg" alt="袁宗南-台北雙星" loading="lazy" /><figcaption>袁宗南-台北雙星</figcaption></figure>
-      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/袁宗南-回建築-768x1152.jpg" alt="袁宗南-回建築" loading="lazy" /><figcaption>袁宗南-回建築</figcaption></figure>
-      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/袁宗南-宏盛國際金融中心-768x1152.jpg" alt="袁宗南-宏盛國際金融中心" loading="lazy" /><figcaption>袁宗南-宏盛國際金融中心</figcaption></figure>
-      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/袁宗南-新光南港老爺行旅-768x512.jpg" alt="袁宗南-新光南港老爺行旅" loading="lazy" /><figcaption>袁宗南-新光南港老爺行旅</figcaption></figure>
-      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/袁宗南-高雄海洋流行音樂中心-768x432.jpg" alt="袁宗南-高雄海洋流行音樂中心" loading="lazy" /><figcaption>袁宗南-高雄海洋流行音樂中心</figcaption></figure>
       <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/袁宗南-吉美一品花園-768x513.jpg" alt="袁宗南-吉美一品花園" loading="lazy" /><figcaption>袁宗南-吉美一品花園</figcaption></figure>
 
-      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/楊豪林-合環新店-768x432.jpg" alt="楊豪琳-合環新店" loading="lazy" /><figcaption>楊豪琳-合環新店</figcaption></figure>
-      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/楊豪林-昕世代-768x480.jpg" alt="楊豪琳-昕世代" loading="lazy" /><figcaption>楊豪琳-昕世代</figcaption></figure>
       <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/楊豪林-台中國泰層峰-768x512.jpg" alt="楊豪琳-台中國泰層峰" loading="lazy" /><figcaption>楊豪琳-台中國泰層峰</figcaption></figure>
-      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/楊豪林-合環御寶-768x506.jpg" alt="楊豪琳-合環御寶" loading="lazy" /><figcaption>楊豪琳-合環御寶</figcaption></figure>
       <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/楊豪林-開璽吾界-768x432.jpg" alt="楊豪琳-開璽吾界" loading="lazy" /><figcaption>楊豪琳-開璽吾界</figcaption></figure>
 
       <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/蕭力仁-大華湖閱-768x692.jpg" alt="蕭力仁-大華湖閱" loading="lazy" /><figcaption>蕭力仁-大華湖閱</figcaption></figure>
       <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/蕭力仁-一豐州-768x520.jpg" alt="蕭力仁-一豐州" loading="lazy" /><figcaption>蕭力仁-一豐州</figcaption></figure>
-      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/蕭力仁-昶賀昆陽園-768x1152.jpg" alt="蕭力仁-昶賀昆陽園" loading="lazy" /><figcaption>蕭力仁-昶賀昆陽園</figcaption></figure>
-      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/蕭力仁-PARK259-768x1152.jpg" alt="蕭力仁-PARK259" loading="lazy" /><figcaption>蕭力仁-PARK259</figcaption></figure>
-      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/蕭力仁-禾碩榮星-768x682.jpg" alt="蕭力仁-禾碩榮星" loading="lazy" /><figcaption>蕭力仁-禾碩榮星</figcaption></figure>
-      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/蕭力仁-瑞光社會住宅-768x512.jpg" alt="蕭力仁-瑞光社會住宅" loading="lazy" /><figcaption>蕭力仁-瑞光社會住宅</figcaption></figure>
-      <figure class="gallery-item"><img src="https://fengi.com.tw/wp-content/uploads/2025/09/蕭力仁-達永沐夏-768x512.jpg" alt="蕭力仁-達永沐夏" loading="lazy" /><figcaption>蕭力仁-達永沐夏</figcaption></figure>
     </div>
   </section>
 
-  <!-- 空間與公設示意（已補齊模擬圖4-5與室內空間4） -->
+  <!-- 空間與公設示意 -->
   <section id="gallery">
     <div class="section-header">
       <div class="subtitle">在開放與靜謐之間</div>
