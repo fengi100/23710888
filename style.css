@@ -78,6 +78,7 @@ section { max-width: 1200px; margin: 0 auto; padding: 56px 24px; }
 .works-grid .gallery-item img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; display: block; }
 .works-grid .gallery-item figcaption { padding: 8px 10px; font-size: 0.86rem; text-align: center; }
 
+/* 雙排名表格（供 location.html 等分頁使用） */
 .tables-dual { display: grid; grid-template-columns: 1.35fr 1fr; gap: 24px; margin-top: 24px; }
 .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; background: var(--bg-card); }
 .table-title { padding: 14px 18px; background: rgba(221, 189, 135, 0.14); border-bottom: 1px solid var(--border); color: var(--gold); font-family: "Noto Serif TC", serif; font-size: 1.05rem; font-weight: 600; display: flex; justify-content: space-between; align-items: center; }
