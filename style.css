@@ -227,87 +227,7 @@ section {
 }
 
 /* =========================================
-   6. 價格表格與附註 (Price Table & Note)
-   ========================================= */
-.table-responsive {
-  width: 100%;
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
-}
-
-.price-table {
-  width: 100%;
-  border-collapse: collapse;
-  background-color: var(--bg-card);
-  border: 1px solid var(--border-color);
-  border-radius: 8px;
-  overflow: hidden;
-  font-size: 0.95rem;
-}
-
-.price-table caption {
-  caption-side: top;
-  text-align: left;
-  font-family: var(--font-serif);
-  font-size: 1.05rem;
-  color: var(--gold-light);
-  padding: 0 0 12px 2px;
-  letter-spacing: 0.04em;
-}
-
-.price-table th,
-.price-table td {
-  padding: 12px 14px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-  white-space: nowrap; /* 強制不換行 */
-}
-
-.price-table thead th {
-  background-color: rgba(201, 168, 106, 0.14);
-  color: var(--gold-light);
-  font-weight: 600;
-  letter-spacing: 0.04em;
-}
-
-.price-table tbody tr:hover {
-  background-color: rgba(255, 255, 255, 0.03);
-}
-
-.price-table tbody tr:last-child td {
-  border-bottom: none;
-}
-
-.price-table tr.highlight-row {
-  background-color: rgba(201, 168, 106, 0.18);
-  color: #ffffff;
-  font-weight: 600;
-}
-
-.price-table tr.highlight-row td {
-  border-top: 1px solid var(--gold);
-  border-bottom: 1px solid var(--gold);
-  color: var(--gold-light);
-}
-
-.center-col {
-  text-align: center;
-}
-
-.num-col {
-  text-align: right;
-  font-variant-numeric: tabular-nums;
-}
-
-.table-note {
-  margin-top: 10px;
-  font-size: 0.85rem;
-  color: var(--text-muted);
-  text-align: right;
-  line-height: 1.6;
-}
-
-/* =========================================
-   7. 預約諮詢表單 (Inquiry Form)
+   6. 預約諮詢表單 (Inquiry Form)
    ========================================= */
 .form-section {
   max-width: 720px;
@@ -391,7 +311,7 @@ section {
 }
 
 /* =========================================
-   8. 頁尾 (Footer)
+   7. 頁尾 (Footer)
    ========================================= */
 footer {
   text-align: center;
@@ -403,14 +323,14 @@ footer {
 }
 
 /* =========================================
-   9. 手機底部懸浮 CTA 列 (Mobile CTA Bar)
+   8. 手機底部懸浮 CTA 列 (Mobile CTA Bar)
    ========================================= */
 .mobile-cta-bar {
   display: none;
 }
 
 /* =========================================
-   10. 手機版與平板響應式設計 (RWD)
+   9. 手機版與平板響應式設計 (RWD)
    ========================================= */
 @media (max-width: 768px) {
   body {
@@ -454,26 +374,6 @@ footer {
 
   section {
     padding: 48px 16px;
-  }
-
-  /* 價格表格：手機版自動縮放、不換行 */
-  .price-table {
-    font-size: 0.78rem; /* 若極小螢幕仍太寬可改 0.72rem */
-  }
-
-  .price-table th,
-  .price-table td {
-    padding: 8px 4px;
-    white-space: nowrap;
-  }
-
-  .price-table caption {
-    font-size: 0.92rem;
-  }
-
-  .table-note {
-    font-size: 0.75rem;
-    text-align: left;
   }
 
   /* 表單單欄排版 */
