@@ -5,9 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>地段與實價排名｜豐基皇居－西區門戶計畫・中正區預售屋</title>
   <meta name="description" content="總面積440公頃西區門戶計畫核心，台北車站六鐵共構、北門與台北雙星。收錄內政部實價登錄北市12區預售屋10月成交排名。" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://wego988.github.io/fengi-west/location.html" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@400;600;700&display=swap" rel="stylesheet" />
+  <!-- LINE / FB / Threads 分享預覽 (Open Graph) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="地段與實價排名｜豐基皇居－西區門戶計畫・中正區預售屋" />
+  <meta property="og:description" content="總面積440公頃西區門戶計畫核心，台北車站六鐵共構、北門與台北雙星。收錄內政部實價登錄北市12區預售屋10月成交排名。" />
+  <meta property="og:url" content="https://wego988.github.io/fengi-west/location.html" />
+  <meta property="og:image" content="https://wego988.github.io/fengi-west/image/資產-17.webp" />
+  <meta property="og:site_name" content="豐基皇居" />
+  <meta property="og:locale" content="zh_TW" />
   <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
@@ -64,13 +74,6 @@
       <div class="subtitle">城心文化底蘊</div>
       <h2>近鄰西區門戶計畫核心台北雙星</h2>
       <p>群山、總統府、豐基皇居、未來雙星－帝王軸線，就此縱橫台北城。</p>
-    </div>
-    <div class="landmarks-grid">
-      <div class="landmark-item">高鐵一日生活圈</div>
-      <div class="landmark-item">機場捷運北門站</div>
-      <div class="landmark-item">台北車站</div>
-      <div class="landmark-item">總統府</div>
-      <div class="landmark-item">台北賓館</div>
     </div>
     <div class="map-scroll">
       <img src="./image/地圖2480.jpg" alt="中正區預售屋豐基皇居台北城空拍實景合成示意圖" loading="lazy" />
@@ -129,16 +132,25 @@
   </section>
 
   <section id="inquiry">
-    <div class="section-header"><div class="subtitle">專人服務</div><h2>預約賞屋與諮詢</h2></div>
+    <div class="section-header">
+      <div class="subtitle">專人服務</div>
+      <h2>預約賞屋與諮詢</h2>
+    </div>
     <div class="form-section">
       <form id="contactForm">
         <div class="form-row">
-          <div class="form-group"><label for="name">1. 姓名 *</label><input type="text" id="name" required /></div>
-          <div class="form-group"><label for="phone">2. 電話 *</label><input type="tel" id="phone" required /></div>
+          <div class="form-group">
+            <label for="name">1. 姓名 *</label>
+            <input type="text" id="name" name="姓名" placeholder="請輸入您的姓名" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">2. 電話 *</label>
+            <input type="tel" id="phone" name="電話" placeholder="例如：0912-345-678" required />
+          </div>
         </div>
         <div class="form-group">
           <label for="contact-time">3. 方便聯絡時間</label>
-          <select id="contact-time">
+          <select id="contact-time" name="方便聯絡時間">
             <option value="皆可">皆可</option>
             <option value="平日上午 (09:00-12:00)">平日上午 (09:00–12:00)</option>
             <option value="平日下午 (13:30-18:00)">平日下午 (13:30–18:00)</option>
@@ -146,14 +158,19 @@
             <option value="假日白天 (10:00-18:00)">假日白天 (10:00–18:00)</option>
           </select>
         </div>
-        <div class="form-group"><label for="message">4. 詢問內容</label><textarea id="message" placeholder="例如：想了解 22–51 坪格局或預約參觀時間"></textarea></div>
+        <div class="form-group">
+          <label for="message">4. 詢問內容</label>
+          <textarea id="message" name="詢問內容" placeholder="例如：想了解 22–51 坪格局或預約參觀時間"></textarea>
+        </div>
         <button type="submit" class="submit-btn" id="submitBtn">送出預約資料</button>
         <p id="formStatus" style="margin-top: 14px; text-align: center; color: var(--gold);"></p>
       </form>
     </div>
   </section>
 
-  <footer><p>豐基建設｜豐基皇居 中正區預售屋（版權 © 2026 豐基建設所有）</p></footer>
+  <footer>
+    <p>豐基建設｜豐基皇居 中正區預售屋（版權 © 2027 豐基建設所有）</p>
+  </footer>
   <div class="mobile-cta-bar">
     <a href="tel:0223710888" class="mobile-cta-btn call">立即致電</a>
     <a href="#inquiry" class="mobile-cta-btn book">預約賞屋</a>
